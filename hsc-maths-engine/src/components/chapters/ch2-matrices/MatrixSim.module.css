@@ -1,0 +1,13 @@
+.canvas { width:100%; height:100%; display:block; }
+.section { display:flex; flex-direction:column; gap:8px; }
+.sectionLabel { font-size:10px; color:var(--text-3); text-transform:uppercase; letter-spacing:.08em; }
+.inputGrid { display:grid; gap:4px; }
+.cellInput { background:var(--bg-2); border:1px solid var(--border); border-radius:6px; color:var(--text); font-family:var(--font-body); font-size:13px; padding:6px 8px; width:100%; text-align:center; outline:none; transition:border .15s; }
+.cellInput:focus { border-color:var(--accent); }
+.detBox { display:flex; flex-direction:column; align-items:center; gap:2px; border-radius:10px; border:1px solid; padding:12px; background:var(--bg-2); grid-column:1/-1; }
+.results { display:flex; flex-direction:column; gap:12px; }
+.matBlock { background:var(--bg-2); border:1px solid var(--border); border-radius:8px; padding:10px; }
+.matLabel { font-size:11px; font-weight:600; margin-bottom:6px; }
+.matGrid { display:grid; gap:4px; }
+.matCell { background:var(--bg-3); border-radius:4px; padding:4px 6px; font-size:11px; color:var(--text-2); text-align:center; font-family:var(--font-body); }
+.singular { font-size:11px; color:#ff6b8a; background:rgba(255,107,138,0.1); border:1px solid rgba(255,107,138,0.3); border-radius:8px; padding:10px; text-align:center; }

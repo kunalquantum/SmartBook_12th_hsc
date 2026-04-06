@@ -1,0 +1,8 @@
+.canvas { width:100%; height:100%; display:block; }
+.modeSel { display:flex; gap:4px; }
+.modeBtn { flex:1; background:var(--bg-2); border:1px solid var(--border); border-radius:6px; color:var(--text-2); font-size:11px; font-family:var(--font-body); padding:6px; cursor:pointer; transition:all .15s; text-transform:capitalize; }
+.modeBtn:hover { border-color:var(--border-2); }
+.modeBtn.active { border-color:var(--accent); color:var(--accent-2); background:var(--accent-glow); }
+.identities { display:flex; flex-direction:column; gap:4px; }
+.idLabel { font-size:10px; color:var(--text-3); text-transform:uppercase; letter-spacing:.08em; }
+.identity { font-size:10px; color:var(--text-2); background:var(--bg-2); border:1px solid var(--border); border-radius:6px; padding:6px 10px; font-family:var(--font-body); }
